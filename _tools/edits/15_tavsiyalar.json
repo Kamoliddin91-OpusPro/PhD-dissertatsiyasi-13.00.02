@@ -1,0 +1,72 @@
+[
+  {
+    "find": "Dissertatsiyaning ilmiy-amaliy natijalari asosida boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt resurslaridan foydalanishga tayyorlash sifatini oshirish yuzasidan quyidagi tavsiyalar ishlab chiqildi.",
+    "mode": "exact",
+    "replace": "Dissertatsiyaning ilmiy-amaliy natijalari asosida boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt resurslaridan foydalanishga tayyorlash sifatini oshirish yuzasidan quyidagi tavsiyalar shakllantirildi."
+  },
+  {
+    "find": "Pedagogika oliy taʼlim muassasalarining 60110000 — Pedagogika va 60111600 — Tasviriy sanʼat oʻqitish metodikasi taʼlim yoʻnalishlari Davlat taʼlim standartlari (DTS) va oʻquv rejalariga sunʼiy intellekt kompetensiyalari boʻyicha umumkasbiy talablarni kiritish; mazkur kompetensiyalarni baholashning yagona milliy mezonlarini ishlab chiqish.",
+    "mode": "exact",
+    "replace": "Pedagogika oliy taʼlim muassasalarining 60110000 — Pedagogika va 60111600 — Tasviriy sanʼat oʻqitish metodikasi taʼlim yoʻnalishlari Davlat taʼlim standartlari (DTS) hamda oʻquv rejalariga sunʼiy intellekt kompetensiyalari boʻyicha umumkasbiy talablarni kiritish; ushbu kompetensiyalarni baholashning yagona milliy mezonlarini ishlab chiqish."
+  },
+  {
+    "find": "Boʻlajak oʻqituvchilarning sunʼiy intellekt kompetensiyalari boʻyicha milliy diagnostika tizimini yaratish va uni davriy monitoring asosida amalga oshirish; ushbu tizimga «SI-IDOM» metodikasining diagnostika vositalarini metodik asos sifatida qabul qilish.",
+    "mode": "exact",
+    "replace": "Boʻlajak oʻqituvchilarning sunʼiy intellekt kompetensiyalari boʻyicha milliy diagnostika tizimini yaratish va uni davriy monitoring asosida joriy etish; tizimning metodik asosi sifatida «SI-IDOM» metodikasining diagnostika vositalarini qabul qilish."
+  },
+  {
+    "find": "Pedagogika oliy taʼlim muassasalarini Midjourney, Adobe Firefly, Stable Diffusion va boshqa professional generativ vositalarning maxsus akademik litsenziyalari bilan markazlashgan tarzda taʼminlash.",
+    "mode": "exact",
+    "replace": "Pedagogika oliy taʼlim muassasalarini Midjourney, Adobe Firefly, Stable Diffusion va boshqa professional generativ vositalarning akademik litsenziyalari bilan markazlashgan tarzda taʼminlash."
+  },
+  {
+    "find": "«Interyer dizaynda sunʼiy intellekt texnologiyalari» fakultativ kursini (60 soat, 2 kredit) interyer dizayn yoʻnalishidagi oʻquv rejalarga zaruriy fakultativ kurs sifatida kiritish; «SI-IDOM» metodikasini joriy etish.",
+    "mode": "exact",
+    "replace": "«Interyer dizaynda sunʼiy intellekt texnologiyalari» fakultativ kursini (60 soat, 2 kredit) interyer dizayn yoʻnalishidagi oʻquv rejalarga zaruriy fakultativ kurs sifatida kiritish hamda «SI-IDOM» metodikasini joriy etish."
+  },
+  {
+    "find": "Sunʼiy intellektga ixtisoslashgan oʻquv-metodik markazlar (AI Studios) tashkil etish — yetarli quvvatga ega kompyuterlar, gʻrafik planshetlar, real-time render uchun mos texnika bilan jihozlangan; bu markazlar talabalarning 24/7 foydalanishi uchun ochiq boʻlishi kerak.",
+    "mode": "exact",
+    "replace": "Sunʼiy intellektga ixtisoslashgan oʻquv-metodik markazlar (AI Studios) tashkil etish: yetarli quvvatga ega kompyuterlar, grafik planshetlar va real vaqtda render qilish uchun mos texnika bilan jihozlash. Bu markazlar talabalarning 24/7 foydalanishi uchun ochiq boʻlishi maqsadga muvofiq."
+  },
+  {
+    "find": "«Akademik halollik va sunʼiy intellekt» kodeksini qabul qilish; talabalarning sunʼiy intellektdan foydalanishini batafsil tartibga soluvchi tartib-qoidalar majmuasini ishlab chiqish va joriy etish.",
+    "mode": "exact",
+    "replace": "«Akademik halollik va sunʼiy intellekt» kodeksini qabul qilish; talabalarning sunʼiy intellektdan foydalanishini batafsil tartibga soluvchi qoidalar majmuasini ishlab chiqish va joriy etish."
+  },
+  {
+    "find": "Professor-oʻqituvchilar uchun majburiy malaka oshirish kursi (40 soatlik) tashkil etish — sunʼiy intellekt asoslari, prompt-engineering, generativ vositalar va pedagogik integratsiya boʻyicha; har bir oʻqituvchi mazkur kursni 2026—2027-yilda muvaffaqiyatli tugatishi kerak.",
+    "mode": "exact",
+    "replace": "Professor-oʻqituvchilar uchun majburiy malaka oshirish kursini (40 soat) tashkil etish: kurs sunʼiy intellekt asoslari, prompt-engineering, generativ vositalar va pedagogik integratsiyani qamrab oladi. Har bir oʻqituvchi mazkur kursni 2026–2027-yillarda muvaffaqiyatli tugatishi maqsadga muvofiq."
+  },
+  {
+    "find": "Talabalarning kursdosh ish, bitiruv malakaviy ishi va malaka oshirish ishlarini bajarishda sunʼiy intellektdan foydalanish boʻyicha aniq metodik koʻrsatma ishlab chiqish; ushbu koʻrsatmada sunʼiy intellekt natijalarining qanday belgilanishi, qanday taqdim etilishi va qanday baholanishi bayon qilinishi lozim.",
+    "mode": "exact",
+    "replace": "Talabalarning kurs ishi, bitiruv malakaviy ishi va malaka oshirish ishlarini bajarishda sunʼiy intellektdan foydalanish boʻyicha aniq metodik koʻrsatma ishlab chiqish: koʻrsatmada sunʼiy intellekt natijalarining qanday belgilanishi, qanday taqdim etilishi va qanday baholanishi bayon qilinishi lozim."
+  },
+  {
+    "find": "Talabalar oʻrtasida har yili milliy-madaniy kontekstga moslashtirilgan «Sunʼiy intellekt yordamida interyer dizayni» tanlovini oʻtkazish — bu professional motivatsiyani oshiradi va mahalliy madaniy meʼrosning sunʼiy intellekt vositalarida ifodalanishini ragʻbatlantiradi.",
+    "mode": "exact",
+    "replace": "Talabalar oʻrtasida har yili milliy-madaniy kontekstga moslashtirilgan «Sunʼiy intellekt yordamida interyer dizayni» tanlovini oʻtkazish; bu kasbiy motivatsiyani oshiradi va mahalliy madaniy merosning sunʼiy intellekt vositalarida ifodalanishini ragʻbatlantiradi."
+  },
+  {
+    "find": "Sunʼiy intellekt vositalarini passiv qabul qilmaslik, har doim ekspert-kuratorlik pozitsiyasini saqlash; sunʼiy intellekt yordamida olingan har bir natijaga tanqidiy mulohaza yuritish; ijodiy-pedagogik mustaqillikni saqlash uchun an’anaviy chizish, eskiz va kompozitsiya mahoratlarini ham rivojlantirib borish.",
+    "mode": "exact",
+    "replace": "Sunʼiy intellekt vositalarini passiv qabul qilmaslik, har doim ekspert-kuratorlik pozitsiyasini saqlash; sunʼiy intellekt yordamida olingan har bir natijaga tanqidiy mulohaza yuritish; ijodiy-pedagogik mustaqillikni taʼminlash uchun anʼanaviy chizish, eskiz va kompozitsiya mahoratlarini ham muntazam rivojlantirib borish."
+  },
+  {
+    "find": "Refleksiv-axloqiy komponentni alohida eʼtibor bilan rivojlantirish: akademik halollik kodeksini puxta oʻrganish, sunʼiy intellekt natijalarining muallifligini doimo aniq belgilash, milliy-madaniy meʼrosga ehtirom bilan munosabatda boʻlish.",
+    "mode": "exact",
+    "replace": "Refleksiv-axloqiy komponentni alohida eʼtibor bilan rivojlantirish: akademik halollik kodeksini puxta oʻzlashtirish, sunʼiy intellekt natijalarining muallifligini har doim aniq belgilash, milliy-madaniy merosga ehtirom bilan munosabatda boʻlish."
+  },
+  {
+    "find": "Refleksiv kundalik yuritish — har bir loyihaviy ish yakunida sunʼiy intellektdan foydalanish boʻyicha qisqa refleksiv yozuv qilish; bu kompetensiyaning izchil rivojlanishi uchun oʻta muhim odat.",
+    "mode": "exact",
+    "replace": "Refleksiv kundalik yuritish: har bir loyihaviy ish yakunida sunʼiy intellektdan foydalanish boʻyicha qisqa refleksiv yozuv qoldirish. Bu kompetensiyaning izchil rivojlanishi uchun zarur kasbiy odatdir."
+  },
+  {
+    "find": "Mazkur tadqiqotning natijalari asosida quyidagi yoʻnalishlarda ilmiy izlanishlar olib borish maqsadga muvofiqdir: sunʼiy intellekt vositalarining meʼmorchilik, sanoat dizayni, kiyim-kechak dizayni va boshqa ijodiy sohalar boʻyicha pedagogik integratsiyasi; mahalliy tildagi prompt-injineriya tizimini ishlab chiqish; oʻzbek meʼmorchiligi va dizayn anʼanalarini sunʼiy intellektga oʻrgatuvchi mahalliy maʼlumotlar bazasi yaratish.",
+    "mode": "exact",
+    "replace": "Mazkur tadqiqotning natijalari asosida quyidagi yoʻnalishlarda ilmiy izlanishlar olib borish maqsadga muvofiq: sunʼiy intellekt vositalarining meʼmorchilik, sanoat dizayni, kiyim-kechak dizayni va boshqa ijodiy sohalardagi pedagogik integratsiyasini oʻrganish; oʻzbek tilidagi prompt-injineriya tizimini ishlab chiqish; oʻzbek meʼmorchiligi va dizayn anʼanalarini sunʼiy intellektga oʻrgatuvchi mahalliy maʼlumotlar bazasini yaratish."
+  }
+]
