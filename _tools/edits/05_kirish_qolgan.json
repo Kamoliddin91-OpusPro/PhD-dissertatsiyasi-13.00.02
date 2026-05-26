@@ -1,0 +1,27 @@
+[
+  {
+    "find": "Uchinchidan, dunyo, MDH va Oʻzbekiston olimlari tomonidan taʼlimda sunʼiy intellektdan foydalanish boʻyicha keng nazariy va amaliy tadqiqotlar bazasi shakllantirilgan. Mazkur bazani tashkil etuvchi beshinchi guruhli tadqiqotlar — umumiy didaktik salohiyat, oʻqituvchi kompetensiyasi, generativ sunʼiy intellekt va dizayn taʼlimi, MDH va Markaziy Osiyo miqyosi, mahalliy pedagogika — har biri muhim hissa qo'shgan. Biroq ushbu tadqiqotlar majmuasida hal etilmagan muhim ilmiy bo'shliq qolmoqda: boʻlajak interyer dizayn oʻqituvchilarini aynan generativ sunʼiy intellekt vositalari bilan ishlash kompetensiyasini shakllantirishga bagʻishlangan, mualliflik metodikasi va pedagogik shart-sharoitlari tizimli ishlab chiqilgan, Oʻzbekiston oliy taʼlimining milliy-madaniy kontekstiga moslashtirilgan, empirik tekshiruv bosqichlaridan o'tgan yaxlit ilmiy ish hozirgacha amalga oshirilmagan edi. Aynan shu ilmiy bo'shliq mazkur tadqiqotning aktualligini, ilmiy yangiligini va fanga qo'shadigan o'ziga xos hissasini belgilab beradi.",
+    "mode": "exact",
+    "replace": "Dunyo, MDH va Oʻzbekiston olimlari tomonidan taʼlimda sunʼiy intellektdan foydalanish boʻyicha keng nazariy va amaliy tadqiqot bazasi yaratilgan. Bu baza besh yoʻnalishdagi izlanishlardan tashkil topgan: umumiy didaktik salohiyat, oʻqituvchi kompetensiyasi, generativ sunʼiy intellekt va dizayn taʼlimi, MDH va Markaziy Osiyo miqyosidagi izlanishlar hamda mahalliy pedagogika. Har biri sohaga muhim hissa qoʻshgan. Shunga qaramay, mazkur tadqiqotlar majmuasida hal etilmagan muhim ilmiy boʻshliq saqlanib turibdi: boʻlajak interyer dizayn oʻqituvchilarini aynan generativ sunʼiy intellekt vositalari bilan ishlash kompetensiyasini shakllantirishga bagʻishlangan, mualliflik metodikasi va pedagogik shart-sharoitlari yaxlit ishlab chiqilgan, Oʻzbekiston oliy taʼlimining milliy-madaniy muhitiga moslashtirilgan hamda empirik tekshiruvdan oʻtgan ilmiy tadqiqot hozirga qadar bajarilmagan edi. Mazkur boʻshliq tadqiqotning dolzarbligi, ilmiy yangiligi va fanga qoʻshadigan oʻziga xos hissasini belgilaydi."
+  },
+  {
+    "find": "Tadqiqotning maqsadi boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt vositalaridan foydalanishga tayyorlash metodikasini ilmiy-nazariy jihatdan asoslash, takomillashtirilgan metodikaning tizimli-strukturaviy modelini yaratish va uni taʼlim jarayoniga joriy etish boʻyicha ilmiy-metodik tavsiyalarni ishlab chiqishdan iborat.",
+    "mode": "exact",
+    "replace": "Tadqiqotning maqsadi — boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt vositalaridan foydalanishga tayyorlash metodikasini ilmiy-nazariy asosda takomillashtirish, uning tizimli-strukturaviy modelini yaratish va taʼlim jarayoniga joriy etish boʻyicha ilmiy-metodik tavsiyalar tayyorlashdir."
+  },
+  {
+    "find": "Tadqiqotning obyekti. Oliy taʼlim muassasalarida boʻlajak interyer dizayn oʻqituvchilarini kasbiy tayyorlash jarayoni tadqiqot obyekti hisoblanadi.",
+    "mode": "exact",
+    "replace": "Tadqiqotning obyekti — oliy taʼlim muassasalarida boʻlajak interyer dizayn oʻqituvchilarini kasbiy tayyorlash jarayonidir."
+  },
+  {
+    "find": "Tadqiqotning predmeti. Boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt vositalaridan foydalanishga tayyorlash metodikasini takomillashtirishning mazmuni, shakli, metodi, vositalari va pedagogik shart-sharoitlari tadqiqot predmetini tashkil etadi.",
+    "mode": "exact",
+    "replace": "Tadqiqotning predmeti — boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt vositalaridan foydalanishga tayyorlash metodikasini takomillashtirishning mazmuni, shakl-koʻrinishlari, metod va vositalari hamda pedagogik shart-sharoitlaridir."
+  },
+  {
+    "find": "Bayon etilgan global va milliy tendensiyalar boʻlajak interyer dizayn oʻqituvchilarini Midjourney, Google Gemini Image Generation va shu kabi generativ vositalardan didaktik maqsadlarda foydalanishga tayyorlashni zamonaviy oliy pedagogik taʼlimning ustuvor vazifalari sirasiga kiritish zaruratini taqozo etadi. Ilmiy-pedagogik manbalarning batafsil tahlili shuni koʻrsatadiki, generativ sunʼiy intellekt vositalarining interyer dizayn pedagogikasiga tizimli integratsiyasiga bagʻishlangan, mualliflik metodikasi va pedagogik shart-sharoitlari tizimli ravishda ishlab chiqilgan, Respublikamizning oliy taʼlim sharoitiga moslashtirilgan yahlit ilmiy tadqiqot hozirga qadar amalga oshirilmagan. Aynan shu ilmiy boʻshliq mazkur dissertatsiyaning dolzarbligi va zaruratini ilmiy jihatdan belgilab beradi.",
+    "mode": "exact",
+    "replace": "Yuqorida bayon etilgan global va milliy tendensiyalar boʻlajak interyer dizayn oʻqituvchilarini Midjourney, Google Gemini Image Generation hamda boshqa generativ vositalardan didaktik maqsadlarda foydalanishga tayyorlashni zamonaviy oliy pedagogik taʼlimning ustuvor vazifalari sirasiga kiritishni talab etmoqda. Ilmiy-pedagogik manbalarning batafsil tahlili shuni koʻrsatdiki, generativ sunʼiy intellekt vositalarining interyer dizayn pedagogikasiga tizimli integratsiyasiga bagʻishlangan, mualliflik metodikasi va pedagogik shart-sharoitlari yaxlit ishlab chiqilgan hamda respublikamiz oliy taʼlim sharoitiga moslashtirilgan keng qamrovli tadqiqot hozirga qadar olib borilmagan. Mazkur ilmiy boʻshliq dissertatsiyaning dolzarbligi va zaruratini obyektiv asoslab beradi."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "find": "Tadqiqotning maqsadi boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt resurslaridan foydalanishga tayyorlash metodikasini ilmiy-nazariy jihatdan asoslash, takomillashtirilgan metodikaning tizimli-strukturaviy modelini yaratish va uni taʼlim jarayoniga joriy etish boʻyicha ilmiy-metodik tavsiyalarni ishlab chiqishdan iborat.",
+    "mode": "exact",
+    "replace": "Tadqiqotning maqsadi — boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt resurslaridan foydalanishga tayyorlash metodikasini ilmiy-nazariy asosda takomillashtirish, uning tizimli-strukturaviy modelini ishlab chiqish hamda taʼlim jarayoniga joriy etish boʻyicha ilmiy-metodik tavsiyalar tayyorlashdan iborat."
+  },
+  {
+    "find": "Tadqiqotning predmeti — boʻlajak interyer dizayn oʻqituvchilarini sunʼiy intellekt resurslaridan foydalanishga tayyorlash metodikasini takomillashtirishning mazmuni, shakli, metodi, vositalari va pedagogik shart-sharoitlari.",
+    "mode": "exact",
+    "replace": "Tadqiqotning predmeti — sunʼiy intellekt resurslaridan foydalanishga tayyorlash metodikasini takomillashtirishning mazmuni, shakl-koʻrinishlari, metod va vositalari hamda pedagogik shart-sharoitlari yigʻindisidir."
+  },
+  {
+    "find": "— ilk bor boʻlajak interyer dizayn oʻqituvchilarining sunʼiy intellekt kompetensiyasi mazmun-strukturasi toʻrt komponent (kognitiv-bilim, loyiha-texnologik, ijodiy-estetik, refleksiv-axloqiy) birligida AI-TPACK modeliga muvofiq aniqlangan;",
+    "mode": "exact",
+    "replace": "boʻlajak interyer dizayn oʻqituvchilarining sunʼiy intellekt kompetensiyasi mazmun-strukturasi AI-TPACK modeliga tayanib, toʻrt komponentning (kognitiv-bilim, loyiha-texnologik, ijodiy-estetik va refleksiv-axloqiy) yaxlit birligi sifatida pedagogika fanida ilk bor aniqlangan;"
+  },
+  {
+    "find": "— interyer dizayn taʼlimida sunʼiy intellektdan foydalanishning yettita didaktik tamoyili va oltita metodik tamoyili takomillashtirilgan;",
+    "mode": "exact",
+    "replace": "interyer dizayn taʼlimida sunʼiy intellektdan foydalanishning yettita didaktik va oltita metodik tamoyili tizimli takomillashtirilgan;"
+  },
+  {
+    "find": "— metodikani takomillashtirishning oltita yaxlit blokdan iborat tizimli-strukturaviy modeli ishlab chiqilgan;",
+    "mode": "exact",
+    "replace": "metodikani takomillashtirishning olti blokli tizimli-strukturaviy modeli ishlab chiqilgan;"
+  },
+  {
+    "find": "— «Generatsiya — Kuratsiya — Integratsiya — Refleksiya» bosqichlariga asoslangan «SI-IDOM» mualliflik metodikasi olti modul tarkibida ishlab chiqilgan;",
+    "mode": "exact",
+    "replace": "«Generatsiya–Kuratsiya–Integratsiya–Refleksiya» bosqichlariga asoslangan, olti moduldan iborat «SI-IDOM» mualliflik metodikasi yaratilgan;"
+  },
+  {
+    "find": "— metodikaning samaradorligini baholashning toʻrt mezonli va toʻrt darajali diagnostika tizimi, koʻrsatkichli-mezonli matritsa va Likert shkalasi (5 ball) asosidagi anketalar majmuasi yaratilgan.",
+    "mode": "exact",
+    "replace": "metodikaning samaradorligini baholash uchun toʻrt mezonli va toʻrt darajali diagnostika tizimi, koʻrsatkichli-mezonli matritsa hamda 5 balli Likert shkalasiga asoslangan anketalar majmuasi yaratilgan."
+  },
+  {
+    "find": "Tadqiqot natijalarining joriy etilishi. Ishlab chiqilgan ilmiy-metodik tavsiyalar Shahrisabz davlat pedagogika instituti, Kamoliddin Behzod nomidagi Milliy rassomlik va dizayn instituti, Nizomiy nomidagi Toshkent davlat pedagogika universiteti hamda A. Avloniy nomidagi Pedagog kadrlarni qayta tayyorlash va malaka oshirish milliy ilmiy-tadqiqot instituti taʼlim jarayoniga toʻrtta dalolatnoma asosida joriy etilgan.",
+    "mode": "exact",
+    "replace": "Tadqiqot natijalarining joriy etilishi. Ishlab chiqilgan ilmiy-metodik tavsiyalar Shahrisabz davlat pedagogika institutining oʻquv jarayoniga, Kamoliddin Behzod nomidagi Milliy rassomlik va dizayn institutining «Interyer dizayni» kafedrasi faoliyatiga, Nizomiy nomidagi Toshkent davlat pedagogika universiteti tegishli fakultetining oʻquv tizimiga, shuningdek A. Avloniy nomidagi Pedagog kadrlarni qayta tayyorlash va ularning malakasini oshirish milliy ilmiy-tadqiqot instituti malaka oshirish kursi mazmuniga toʻrtta dalolatnoma asosida joriy etilgan."
+  },
+  {
+    "find": "Dissertatsiyaning tuzilishi va hajmi. Dissertatsiya kirish, uchta bob, har bobga doir xulosalar, umumiy xulosa va tavsiyalar, foydalanilgan adabiyotlar roʻyxati hamda ilovalardan tashkil topgan. Asosiy matn 156 sahifani, foydalanilgan adabiyotlar roʻyxati 218 manbani, ilovalar 28 sahifani tashkil etadi.",
+    "mode": "exact",
+    "replace": "Dissertatsiyaning tuzilishi va hajmi. Ish kirish, uch bob va har bobga doir xulosalar, umumiy xulosa va tavsiyalar, foydalanilgan adabiyotlar roʻyxati hamda ilovalardan iborat. Asosiy matn 156 sahifani, foydalanilgan adabiyotlar 218 manbani, ilovalar 28 sahifani egallaydi."
+  }
+]
